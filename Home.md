@@ -27,6 +27,7 @@ Der Fokus liegt ausdrücklich auf **Entkopplung**, **Event-Streaming**, **IoT-In
 * Kennzeichen-basierte Einfahrtserkennung
 * Regelprüfung (z. B. reservierte Plätze)
 * Automatisierte Benachrichtigungen bei Verstößen
+* Automatisierte Benachrichtigung, wenn umgeparkt werden muss
 * Speicherung & Analyse historischer Daten
 * Prototypische, verteilte MOA-Architektur mit klarer Service-Trennung
 
@@ -86,6 +87,13 @@ Im **GitHub Projects Board** werden Aufgaben, Epics & Meilensteine verwaltet.
 * Analytics & InfluxDB
 * Web-Dashboard
 * Dokumentation & Präsentation
+
+Gruppenrolle und Organisation
+Möglich Rollen:
+* Projektlead/Projektkoordination
+* Technical Lead?
+* Entwicklung
+* Dokumentation
 
 ---
 
