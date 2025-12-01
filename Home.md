@@ -59,17 +59,16 @@ Alle Komponenten sind voneinander vollständig entkoppelt und kommunizieren nur 
 
 Hier findest du die wichtigsten Dokumentationsbereiche (werden fortlaufend erweitert):
 
-* **[[Systemarchitektur](https://chatgpt.com/c/Systemarchitektur.md)](./Systemarchitektur.md)**
-* **[[MQTT Topics & Datenstrukturen](https://chatgpt.com/c/Topics.md)](./Topics.md)**
-* **[[Geräte & Sensorik (ESP32, Metallsensoren)](https://chatgpt.com/c/Devices.md)](./Devices.md)**
-* **[[ALPR auf Raspberry Pi Zero](https://chatgpt.com/c/ALPR-Service.md)](./ALPR-Service.md)**
-* **[[Services (State, Violation, Analytics, Notification)](https://chatgpt.com/c/Services.md)](./Services.md)**
-* **[[Web-Dashboard](https://chatgpt.com/c/Dashboard.md)](./Dashboard.md)**
-* **[[Arduino Anzeige](https://chatgpt.com/c/ArduinoDisplay.md)](./ArduinoDisplay.md)**
-* **[[Zeitreihen & Analytics (InfluxDB)](https://chatgpt.com/c/Analytics.md)](./Analytics.md)**
-* **[[Setup & Installation](https://chatgpt.com/c/Setup.md)](./Setup.md)**
-* **[[Projektorganisation & Aufgabenverteilung](https://chatgpt.com/c/ProjectManagement.md)](./ProjectManagement.md)**
-
+* **Systemarchitektur**
+* **MQTT Topics & Datenstrukturen**
+* **Geräte & Sensorik (ESP32, Metallsensoren)**
+* **ALPR auf Raspberry Pi Zero**
+* **Services (State, Violation, Analytics, Notification)**
+* **Web-Dashboard**
+* **Arduino Anzeige**
+* **Zeitreihen & Analytics (InfluxDB)**
+* **Setup & Installation**
+* **Projektorganisation & Aufgabenverteilung**
 ---
 
 # 👥 **Projektorganisation**
