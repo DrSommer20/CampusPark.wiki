@@ -66,8 +66,7 @@ Alle Komponenten sind voneinander vollständig entkoppelt und kommunizieren nur 
 
 Hier findest du die wichtigsten Dokumentationsbereiche (werden fortlaufend erweitert):
 
-* **Systemarchitektur**
-* **MQTT Topics & Datenstrukturen**
+* **[Systemarchitektur & MQTT Topics](https://github.com/DrSommer20/CampusPark/wiki/Systemarchitektur)**
 * **Geräte & Sensorik (ESP32, Metallsensoren)**
 * **ALPR auf Raspberry Pi Zero**
 * **Services (State, Violation, Analytics, Notification)**
