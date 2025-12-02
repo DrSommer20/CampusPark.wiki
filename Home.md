@@ -35,7 +35,7 @@ Der Fokus liegt ausdrücklich auf **Entkopplung**, **Event-Streaming**, **IoT-In
 
 **Use Case Definition**
 tbd
-**Use Case Diagram**
+#**Use Case Diagram**
 tbd
 ---
 
