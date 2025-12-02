@@ -1,11 +1,11 @@
-# 📘 **CampusPark – Projektübersicht**
+# **CampusPark – Projektübersicht**
 
 Willkommen im offiziellen Wiki des Projekts **CampusPark** – einem verteilten, eventbasierten IoT-System zur intelligenten Parkplatzorganisation auf dem DHBW-Campus.
 Dieses Wiki dient als zentrale Dokumentationsplattform für Architektur, Umsetzung, Projektplanung, Meetings und technische Hintergründe.
 
 ---
 
-# 🚗 **Projektidee**
+# **Projektidee**
 
 CampusPark überwacht die Parkplatzsituation auf dem DHBW-Campus mithilfe von:
 
@@ -15,25 +15,27 @@ CampusPark überwacht die Parkplatzsituation auf dem DHBW-Campus mithilfe von:
 * einer Reihe unabhängiger **Publisher- und Subscriber-Services**, die Ereignisse verarbeiten, aggregieren und darauf reagieren
 * Edge-Displays (Arduino) für die Anzeige freier Plätze
 * Web-Visualisierung für Live-Belegung, Statistiken und Warnungen
+* Userverwaltung (Registrierung mit Kennzeichen, Kurs, Handynummer)
 
 Der Fokus liegt ausdrücklich auf **Entkopplung**, **Event-Streaming**, **IoT-Integration** sowie **automatisierter Auswertung**, nicht auf monolithischen Webanwendungen.
 
 ---
 
-# 🎯 **Ziele**
+# **Ziele**
 
 * Automatische Erfassung von belegten/freien Parkplätzen
 * Echtzeit-Belegungsübersicht für Campus-Nutzer
 * Kennzeichen-basierte Einfahrtserkennung
+* Kursplanbasierte Parkplatzzuordnung (anhand geplanter Vorlesungszeit -> möglichst wenig Umparken)
 * Regelprüfung (z. B. reservierte Plätze)
 * Automatisierte Benachrichtigungen bei Verstößen
 * Automatisierte Benachrichtigung, wenn umgeparkt werden muss
-* Speicherung & Analyse historischer Daten
+* Speicherung & Analyse historischer Daten (Belegungsanalyse etc.)
 * Prototypische, verteilte MOA-Architektur mit klarer Service-Trennung
 
 ---
 
-# 🧩 **Systemarchitektur – High Level**
+# **Systemarchitektur – High Level**
 
 Das System folgt strikt dem Prinzip **Publisher → Broker → Subscriber**:
 
@@ -56,7 +58,7 @@ Alle Komponenten sind voneinander vollständig entkoppelt und kommunizieren nur 
 
 ---
 
-# 🗂️ **Architektur- und Topic-Dokumentation**
+# **Architektur- und Topic-Dokumentation**
 
 Hier findest du die wichtigsten Dokumentationsbereiche (werden fortlaufend erweitert):
 
