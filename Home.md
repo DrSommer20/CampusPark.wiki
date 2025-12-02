@@ -15,7 +15,7 @@ CampusPark überwacht die Parkplatzsituation auf dem DHBW-Campus mithilfe von:
 * einer Reihe unabhängiger **Publisher- und Subscriber-Services**, die Ereignisse verarbeiten, aggregieren und darauf reagieren
 * Edge-Displays (Arduino) für die Anzeige freier Plätze
 * Web-Visualisierung für Live-Belegung, Statistiken und Warnungen
-* Userverwaltung (Registrierung mit Kennzeichen, Kurs, Handynummer)
+* Userverwaltung (Registrierung mit Kennzeichen, Kurs, Handynummer, Name Passwort)
 
 Der Fokus liegt ausdrücklich auf **Entkopplung**, **Event-Streaming**, **IoT-Integration** sowie **automatisierter Auswertung**, nicht auf monolithischen Webanwendungen.
 
@@ -78,7 +78,7 @@ Hier findest du die wichtigsten Dokumentationsbereiche (werden fortlaufend erwei
 * **Projektorganisation & Aufgabenverteilung**
 ---
 
-# 👥 **Projektorganisation**
+# **Projektorganisation**
 
 Das Projekt folgt einem agilen, iterativen Ansatz.
 Im **GitHub Projects Board** werden Aufgaben, Epics & Meilensteine verwaltet.
@@ -96,14 +96,15 @@ Im **GitHub Projects Board** werden Aufgaben, Epics & Meilensteine verwaltet.
 
 Gruppenrolle und Organisation
 Möglich Rollen:
-* Projektlead/Projektkoordination
-* Technical Lead?
-* Entwicklung
-* Dokumentation
+* Projektlead/Projektkoordination - Paula
+* Technical Lead - Tim
+* Entwicklung Visuelle Darstellung - Sebastian, Paul
+* Hardware Entwicklung - Tim , Paul
+* Dokumentation (User Dokumentation, Admin Doku, Use Cases) - Johanna, Paula
 
 ---
 
-# 🧪 **MVP (Minimal Viable Prototype)**
+# **MVP (Minimal Viable Prototype)**
 
 Der erste lauffähige Prototyp beinhaltet:
 
