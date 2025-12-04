@@ -33,9 +33,9 @@ Der Fokus liegt ausdrücklich auf **Entkopplung**, **Event-Streaming**, **IoT-In
 * Speicherung & Analyse historischer Daten (Belegungsanalyse etc.)
 * Prototypische, verteilte MOA-Architektur mit klarer Service-Trennung
 
-**Use Case Definition**## 
+Use Case Definition
 tbd
-#**Use Case Diagram**## 
+Use Case Diagram
 tbd
 ---
 
