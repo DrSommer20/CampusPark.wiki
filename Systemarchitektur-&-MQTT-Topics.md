@@ -19,8 +19,7 @@ Keine direkte Kopplung – reine Event-getriebene Integration.
 - **Arduino Display Node** (Anzeige freier Plätze)
 
 ---
-
-<img width="810" height="722" alt="MQTT Aufbau (2)" src="https://github.com/user-attachments/assets/4cde1a12-0cbf-4acd-b41f-111c1b3b3b2f" />
+<img width="735" height="721" alt="MQTT Aufbau" src="https://github.com/user-attachments/assets/dacdf186-3543-47d5-b603-403c43a4490f" />
 
 ---
 ## Topics
